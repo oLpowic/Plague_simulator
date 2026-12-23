@@ -3,4 +3,5 @@ build/
 
 
 .\vscode*
-vscode/*.exe
+vscode/
+*.exe
